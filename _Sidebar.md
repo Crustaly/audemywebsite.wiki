@@ -1,7 +1,4 @@
 # [Home](https://github.com/Crustaly/audemywebsite/wiki)
-
-***
-
 ## Accessibility
 * [Introduction](https://github.com/Crustaly/audemywebsite/wiki/Accessibility-Introduction)
 * For Everyone
