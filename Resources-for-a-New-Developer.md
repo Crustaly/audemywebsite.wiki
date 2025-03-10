@@ -20,7 +20,7 @@ All of Audemy's code must be WCAG 2.2 AA Compliant. Not only is WCAG 2.2 mandate
 * [Unofficial plain-language WCAG 2.2 Resource](https://docs.google.com/presentation/d/13lq7qe_O0z3oN4Y0aG9_QMQomJGz3eUEwX7WydKh39Q/edit?usp=sharing)
   * This is not a legal document and should not be treated as such
 
-For more information, look through the Audemy accessibility wiki for developers (TBD). 
+For more information, look through the Audemy accessibility wiki for developers (TBD) or contact @Carter Sargent. 
 
 ## Team
 Audemy uses a mixture of GitHub and Trello to track important deadlines and workload. 
