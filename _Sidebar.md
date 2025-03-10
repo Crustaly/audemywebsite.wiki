@@ -19,6 +19,6 @@
 * For Designers
 * For Management
 ## Introductory Resources
-* Resources for a New Developer
+* [Resources for a New Developer](https://github.com/Crustaly/audemywebsite/wiki/Resources-for-a-New-Developer)
 * Resources for a New Designer 
 * Resources for a New Project Manager
