@@ -29,6 +29,7 @@ Use the setup in the guide to configure GCP for local deployment
 
 ## Error: `403: Permission denied`
    Verify that the IAM permissions for your GCP account include roles/texttospeech.admin. \
-   Run `gcloud auth application-default login `to authenticate properly.
+   Run `gcloud auth application-default login `to authenticate properly. \
+   Run `gcloud auth application-default print-access-token` to check access token is successfully generated. 
 
 
