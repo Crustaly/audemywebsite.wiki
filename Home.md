@@ -3,6 +3,7 @@ Welcome to the audemywebsite wiki!
 (This wiki is under development. For wiki questions, feel to ping Carter Sargent on Slack!)
 
 ### Resources for a new developer (TBD)
+* Google Cloud Setup - For local deployment [Docs]
 ### Resources for a new designer (TBD)
 ### Resources for a new accessibility specialist (TBD)
 ### Resources for a new project manager (TBD)
