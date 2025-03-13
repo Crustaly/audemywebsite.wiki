@@ -6,12 +6,13 @@
 4. Billing enabled on your GCP project.
 
 # GCP Vercel Integration
-https://www.gcpvercel.com/docs/usage \
-Use the above link and follow the docs given to test the code for production
+- Follow the [GCP Vercel Integration Guide](https://www.gcpvercel.com/docs/usage) to configure GCP for production deployment. \
+- Since we are initializing with GCP, we do not need to set `GOOGLE_APPLICATION_CREDENTIALS` manually.
 
 # For local deployment
-https://cloud.google.com/sdk/docs/initializing \
-Use the setup in the guide to configure GCP for local deployment
+- Use the [Google Cloud SDK Initialization Guide](https://cloud.google.com/sdk/docs/initializing) to configure your local environment.
+\
+- Ensure you have vercel CLI installed `(npm i -g vercel)`.
 
 # Testing
 - Our web application is serverless in production but to run locally we will be using node.js server  
