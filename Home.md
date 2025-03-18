@@ -5,7 +5,7 @@ Welcome to the audemywebsite wiki!
 ### Resources for a new developer (TBD)
 * Google Cloud Setup - [Docs](https://github.com/Crustaly/audemywebsite/wiki/Google-Cloud-Setup)
 ### Resources for a new designer (TBD)
-* https://www.figma.com/design/bmNITlaWvUd63PbZ8bfo4y?fuid=1387112968870171089&prev-plan-id=1401666851597699264&prev-plan-type=team&prev-selected-view=recentsAndSharing
+* Figma - [Figma link](https://www.figma.com/design/bmNITlaWvUd63PbZ8bfo4y?fuid=1387112968870171089&prev-plan-id=1401666851597699264&prev-plan-type=team&prev-selected-view=recentsAndSharing)
 ### Resources for a new accessibility specialist (TBD)
 ### Resources for a new project manager (TBD)
 
