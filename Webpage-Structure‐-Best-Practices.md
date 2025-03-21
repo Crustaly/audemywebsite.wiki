@@ -15,6 +15,6 @@ As shown in this [WebAIM study on screen reader information](https://webaim.org/
   * Try surrounding the combined header + text with a single div tag
 * Does the heading have the proper level? 
   * There should only be one h1 on a page 
-  * While you can skip a header level (ex. a page can have a h1 and two h3 but no h2), it should correspond with the real importance of the header 
+  * While you can skip a header level (ex. a page can have a h1 and two h3 but no h2), heading level should correspond with the real importance of the header 
 
 ## ARIA
