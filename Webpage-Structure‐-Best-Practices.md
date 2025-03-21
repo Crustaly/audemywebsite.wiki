@@ -18,3 +18,13 @@ As shown in this [WebAIM study on screen reader information](https://webaim.org/
   * While you can skip a header level (ex. a page can have a h1 and two h3 but no h2), heading level should correspond with the real importance of the header 
 
 ## ARIA
+
+The most important rule of ARIA: 
+**No ARIA is Better Than Bad ARIA!**
+
+If you are going to add ARIA, make sure it is appropriate. 
+
+### But what is ARIA? 
+
+### Learning more about ARIA
+* [ARIA Best Practices](https://www.csun.edu/universal-design-center/aria-best-practices)
