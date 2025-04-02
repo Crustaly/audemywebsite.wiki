@@ -5,7 +5,7 @@
 Accessibility removes barriers that people with disabilities face in accessing the digital or physical world. Keep in mind, the disability experience is intersectional and incredibly diverse, even among people with the exact same medical conditions. When making a website accessible, here are some key points to keep in mind:
 
 * Is the website compatible with assistive technology? 
-  * An important factor here is predictability. In general, assistive technology can interact with standard website components such as buttons, links, images, headings, etc. However, if for example a heading is being used as a paragraph or a div is being used as a link, this can cause a lot of confusion and make the webpage less accessible. Keep your code predicable. 
+  * An important factor here is predictability. In general, assistive technology can interact with standard website components such as buttons, links, images, headings, etc. However, if for example a heading is being used as a paragraph or a div is being used as a link, this can cause a lot of confusion and make the webpage less accessible. **Keep your code predicable.** 
 * Is your website being tested by diverse populations?
   * Keep in mind, even in the category of "blindness", there is a ton of variety in the specific medical conditions, assistive technology preferences, and intersectional identities. 
   * Many people do not have just one disability. For example, someone may need a screen reader AND an adaptive keyboard. Make sure not to make assumptions about someone's ability. 
@@ -18,14 +18,10 @@ Although Audemy is made primarily for blind and low vision students, other acces
 1. Blind and low vision students may have additional disabilities
 2. Parents and caretakers of blind and low vision students need to be able to operate the website and those individuals may have additional disabilities
 
-## Defining Assistive Technology?
-
-### Screen Reader
-
-### Screen Magnification
-
-### Speech to Text
-
-### Refreshable Braille Displays
-
-### Adaptive Keyboards
+## Resources
+* [Simple introduction to WCAG 2.1 AA](https://docs.google.com/presentation/d/13lq7qe_O0z3oN4Y0aG9_QMQomJGz3eUEwX7WydKh39Q/edit?usp=sharing)
+* [How to define web accessibility](https://docs.google.com/presentation/d/1r2Xd-MxAf0YH_0FENo3V8IBfJ-3_ij6w3Lj_SMrd1vU/edit?usp=sharing)
+* [How to write disability-focused content](https://www.boia.org/blog/a-quick-style-guide-for-writing-disability-focused-content)
+* [Alerting assistive technology of changing content](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-live)
+* [Using a Mac screen reader](https://www.apple.com/voiceover/info/guide/_1121.html)
+* [Using a Windows screen reader](https://support.microsoft.com/en-us/windows/complete-guide-to-narrator-e4397a0d-ef4f-b386-d8ae-c172f109bdb1#windowsversion=windows_11)
