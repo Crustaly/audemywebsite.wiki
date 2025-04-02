@@ -25,3 +25,4 @@ Although Audemy is made primarily for blind and low vision students, other acces
 * [Alerting assistive technology of changing content](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-live)
 * [Using a Mac screen reader](https://www.apple.com/voiceover/info/guide/_1121.html)
 * [Using a Windows screen reader](https://support.microsoft.com/en-us/windows/complete-guide-to-narrator-e4397a0d-ef4f-b386-d8ae-c172f109bdb1#windowsversion=windows_11)
+* [What being blind really looks like](https://www.perkins.org/what-blindness-really-looks-like/)
