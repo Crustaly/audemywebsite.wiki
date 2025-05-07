@@ -3,7 +3,7 @@ Welcome to the audemywebsite wiki!
 (This wiki is under development. For wiki questions, feel to ping Carter Sargent on Slack!)
 
 ### Resources for a new developer (TBD)
-* Setup on your system - [Docs](https://github.com/Crustaly/audemywebsite/wiki/Google-Cloud-Setup)
+* Setup on your system - [Docs](https://github.com/Crustaly/audemywebsite/wiki/Setup-on-your-system)
 * Contribution Rules - [Rules](https://github.com/Crustaly/audemywebsite/wiki/Contributing-Rules)
 * Bug Reporting guidelines - [Guidelines](https://github.com/Crustaly/audemywebsite/wiki/Bug-Reporting-Guidelines)
 ### Resources for a new designer (TBD)
