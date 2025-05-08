@@ -26,14 +26,14 @@ JWT_SECRET=xxxxxxxxx
 3. Click **Create Credentials** → **OAuth Client ID**
 4. Select **Web application**
 5. Under **Authorized JavaScript origins**, add authorized URIs
-6. Under **Authorized redirect URIs or match the redirect URL you handle in your app.
+6. Under **Authorized redirect URIs** match the redirect URL you handle in your app.
 
 7. Click **Create**. Copy the **Client ID** and paste it into your `.env` file.
 ---
 
 ## 3. Tips for Local Development
 
-- Restart `vite` or `vercel dev` after editing `.env.local`.
+- Restart `vite` or `vercel dev` after editing `.env`.
 - Make sure your CORS settings allow `localhost:5173` on the backend.
 - Don’t forget to **secure your API endpoints**.
 
