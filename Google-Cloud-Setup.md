@@ -14,12 +14,12 @@
 - Ensure you have vercel CLI installed `(npm i -g vercel)`.
 
 # Testing
-- Our web application is serverless in production but to run locally we will be using node.js server  
-- Open two terminals:
-  1. Run `vercel dev` in one terminal.
-  2. Run `npm run dev` in another terminal.
+- Our web application is serverless in production. For local development, use the Vercel CLI.
 
-- Our website is hosted at port 5173. To check POST requests, monitor the `vercel dev` terminal for logs and errors.
+- Run `vercel dev` in one terminal.
+
+- The local server runs on port 3000 by default. Monitor the `vercel dev` terminal for POST request logs and potential errors.
+- Since we use Vercel, our backend and frontend are hosted at the same URL - localhost:3000.
 
 # Common Issues & Fixes
 
