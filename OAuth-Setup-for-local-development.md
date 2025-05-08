@@ -33,7 +33,7 @@ JWT_SECRET=xxxxxxxxx
 
 ## 3. Tips for Local Development
 
-- Restart `vite` or `vercel dev` after editing `.env`.
+- Restart `vercel dev` after editing `.env`.
 - Make sure your CORS settings allow `localhost:3000` on the backend.
 - Don’t forget to **secure your API endpoints**.
 
