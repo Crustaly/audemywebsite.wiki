@@ -1,5 +1,5 @@
 
-This guide walks you through setting up **Google OAuth** for **local development** in a project that uses **Vue 3 with Vite** on the frontend and **Node.js** on the backend (e.g., Express or Vercel serverless).
+This guide walks you through setting up **Google OAuth** for **local development** in a project that uses **Vue 3 with Vite** on the frontend and **Node.js** on the backend. 
 
 ---
 
