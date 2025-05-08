@@ -39,7 +39,7 @@ JWT_SECRET=xxxxxxxxx
 
 ---
 
-## 🔐 References
+## References
 
 - [Google Identity Docs](https://developers.google.com/identity/protocols/oauth2)
 - [vue3-google-login on npm](https://www.npmjs.com/package/vue3-google-login)
