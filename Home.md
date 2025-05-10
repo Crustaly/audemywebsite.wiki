@@ -1,6 +1,6 @@
 Welcome to the audemywebsite wiki!
 
-(This wiki is under development. For wiki questions, feel to ping Carter Sargent on Slack!)
+_(This wiki is under development. For wiki questions, feel to ping Carter Sargent on Slack!)_
 
 ### Resources for a new developer (TBD)
 * Setup on your system - [Docs](https://github.com/Crustaly/audemywebsite/wiki/Setup-on-your-system)
@@ -12,19 +12,25 @@ Welcome to the audemywebsite wiki!
 ### Resources for a new project manager (TBD)
 
 ## Wiki Infrastructure 
-* Basic Website 
+**Basic Website**
   * Introduction
   * For Everyone
   * For Developers 
   * For Designers
   * For management
-* GameZone
+
+**GameZone**
   * Introduction
   * For Everyone 
   * For Developers
   * For Designers 
   * For Management
-* Accessibility
+
+**Reusable Vue Components**
+  * `Banner`
+  * Other Reusable Components _(to be added)_
+
+**Web Accessibility**
   * [Introduction](https://github.com/Crustaly/audemywebsite/wiki/Accessibility-Introduction)
   * For Everyone
     * [Writing Alt Text](https://github.com/Crustaly/audemywebsite/wiki/Writing-Alt-Text)
