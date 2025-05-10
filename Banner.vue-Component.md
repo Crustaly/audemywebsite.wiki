@@ -12,6 +12,15 @@ src/components/AccountPages/Banner.vue
 - It is reusable in account-related forms (e.g., Log In, School Form, Sign Up, Forgot Password) and customizable via `props`.
   - Supports background and curve color customization & decorative images
 
+## Table of Contents
+- [Props](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#props)
+  - [Complete Example](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#complete-example)
+- [Responsive Design](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#responsive-design)
+- [How to Extend or Customize](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#how-to-extend-or-customize)
+  - [Extension Example](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#extension-example) 
+
+<hr>
+
 ## Props
 
 | Prop          | Type    | Required / Default | Purpose                                                                                                      | Example Usage                                                       |
@@ -55,34 +64,52 @@ src/components/AccountPages/Banner.vue
 
 **1.** Define a new `secondaryImg` prop in `Banner.vue`:
 ```
-// Banner.vue: <script setup> area
+/* * * * * * Banner.vue * * * * * */
 
-props: {
-  secondaryImg: {
-    type: String,
-    required: false
-  }
-}
+<script setup>
+
+...
+
+import { defineProps } from "vue";
+const props = defineProps({
+    CarlImgPath: {
+        type: String,
+        required: false,
+    }, 
+    secondaryImg: {
+      type: String,
+      required: false
+    },
+    ... 
+});
+
+... 
+
+</script>
 ```
 
 **2.** Add an `<img>` tag in the `<template>` to display the image:
 ```
-<!--
-  Banner.vue: <template> area
--->
+<!-- * * * * * Banner.vue * * * * * -->
 
-<img :src="secondaryImg" alt="Secondary Image" class="absolute z-10" />
+<template>
+  ... 
+  <img :src="secondaryImg" alt="Secondary Image" class="absolute z-10" />
+  ...
+</template>
 ```
 
 **3.** Pass the image path when using the Banner component in your page:
 ```
-<!--
-  yourPageName.vue: <template> area
--->
+<!-- * * * * * yourPageName.vue * * * * * -->
 
-<Banner
-  :carlImgPath="'/path/to/carl/image.png'"
-  :secondaryImg="'/path/to/your/image.png'"
+<template>
   ...
-/>
+  <Banner
+    :carlImgPath="'/path/to/carl/image.png'"
+    :secondaryImg="'/path/to/your/image.png'"
+    ...
+  />
+  ...
+</template>
 ```
