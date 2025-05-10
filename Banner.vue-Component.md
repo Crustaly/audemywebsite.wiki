@@ -33,11 +33,11 @@ src/components/AccountPages/Banner.vue
 ### Complete Example
 ```
 <Banner 
-  id="login-banner"
-  :CarlImgPath="'/assets/images/LoginImg/logo-icon.svg'" 
-  bgColor="#f5bc8d"
-  curveColor="#f8cba6"
-  :isPageShort="showSchoolForm"
+    id="login-banner"
+    :CarlImgPath="'/assets/images/LoginImg/logo-icon.svg'" 
+    bgColor="#f5bc8d"
+    curveColor="#f8cba6"
+    :isPageShort="showSchoolForm"
 />
 ```
 
@@ -48,7 +48,7 @@ src/components/AccountPages/Banner.vue
 ## Responsive Design
 - The `Banner` component follows mobile-first principles and uses the `checkDeviceType()` composable to adapt its layout based on screen size/device type:
   - The composable returns two flags: `isMobile` & `isTablet`
-  - For reference, see: ```src/Utilities/checkDeviceType.js```
+  - For reference, see: [```src/Utilities/checkDeviceType.js```](https://github.com/Crustaly/audemywebsite/blob/main/src/Utilities/checkDeviceType.js)
 - `Banner` uses these to apply dynamic Vue `:class` bindings that control layout and decorative image positioning.
 - Large or desktop viewports are identified when **both** `isMobile` and `isTablet` are `false`.
   - e.g., ```!isMobile && !isTablet``` 
@@ -77,8 +77,8 @@ const props = defineProps({
         required: false,
     }, 
     secondaryImg: {
-      type: String,
-      required: false
+        type: String,
+        required: false
     },
     ... 
 });
@@ -93,9 +93,18 @@ const props = defineProps({
 <!-- * * * * * Banner.vue * * * * * -->
 
 <template>
-  ... 
-  <img :src="secondaryImg" alt="Secondary Image" class="absolute z-10" />
-  ...
+    ... 
+    <img 
+        :src="secondaryImg" 
+        alt="Secondary Image" 
+        class="absolute z-10" 
+        :class="[
+            !isTablet && !isMobile ? 'w-[__px] left-[__%] top-[__%]' : '',
+            isTablet ? 'w-[__px] left-[__%] top-[__%]' : '',
+            isMobile ? 'w-[__px] left-[__%] top-[__%]' : '',
+         ]"
+    />
+    ...
 </template>
 ```
 
@@ -104,12 +113,12 @@ const props = defineProps({
 <!-- * * * * * yourPageName.vue * * * * * -->
 
 <template>
-  ...
-  <Banner
-    :carlImgPath="'/path/to/carl/image.png'"
-    :secondaryImg="'/path/to/your/image.png'"
     ...
-  />
-  ...
+    <Banner
+        :carlImgPath="'/path/to/carl/image.png'"
+        :secondaryImg="'/path/to/your/image.png'"
+        ...
+    />
+    ...
 </template>
 ```
