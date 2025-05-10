@@ -46,8 +46,9 @@ src/components/AccountPages/Banner.vue
 
 ## How to Extend or Customize
 - You can modify the `Banner` component by passing custom `props` or adjusting its CSS `:class` bindings to suit your page.
-- To add additional images to the banner, define new custom `props` in the `Banner.vue` component.
-- Then, reference these `props` in the page `<template>` by passing the image paths through Vue's dynamic binding syntax.
+  - To easily edit/add new `SVG` waves, use [GetWaves.io](https://getwaves.io/) (online tool).
+- To add additional images or decorative waves to the banner, define new custom `props` in the `Banner.vue` component.
+  - Then, reference these `props` in the page `<template>` by passing the image paths through Vue's dynamic binding syntax.
 
 ### Extension Example
 > To add a secondary image to the banner:
