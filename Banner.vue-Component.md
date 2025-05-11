@@ -109,7 +109,7 @@ const props = defineProps({
 </template>
 ```
 
-**3.** 3. Use in your page:
+**3.** Use in your page (e.g., `yourPageName.vue`):
 ```
 <template>
     <!-- * * * * * yourPageName.vue * * * * *  -->
