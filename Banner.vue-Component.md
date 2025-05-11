@@ -289,9 +289,9 @@ const { isMobile, isTablet } = useDeviceType();
 
 | Viewport          | Screenshot                                     |
 |-------------------|------------------------------------------------|
-| **Mobile / Small**   | <img src="link-to-mobile-demo.png" width="300">     |
-| **Tablet / Medium**  | <img src="link-to-tablet-demo.png" width="300">     |
-| **Desktop / Large**  | <img src="link-to-desktop-demo.png" width="300">    |
+| **Mobile / Small**   | <img src="https://github.com/user-attachments/assets/6c0c4aa3-48f2-440e-9382-0811e8fd0058" width="300">     |
+| **Tablet / Medium**  | <img src="https://github.com/user-attachments/assets/4e049328-37dc-4705-812f-df28ac3387de" width="300">     |
+| **Desktop / Large**  | <img src="https://github.com/user-attachments/assets/afb16abe-61cb-4e3a-9add-cc97ed3aa57a" width="300">    |
 
 ## 📋 Summary
 - `Banner.vue` provides a flexible, mobile-first decorative layout element for forms.
