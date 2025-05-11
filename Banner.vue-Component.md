@@ -96,6 +96,7 @@ const props = defineProps({
 ```
 <template>
     <!-- * * * * * Banner.vue * * * * * -->
+    <!-- NOTE: Replace 'w-[__px] left-[__%] top-[__%]' with actual pixel/percentage values. Optionally, use 'right' and/or 'bottom' for positioning -->
     <img 
         :src="secondaryImg" 
         alt="Secondary Image" 
