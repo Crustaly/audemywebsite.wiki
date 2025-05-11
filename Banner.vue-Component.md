@@ -1,4 +1,4 @@
-# `Banner` Component
+# `Banner` Component (wip)
 
 ## Location
 ```
