@@ -116,7 +116,7 @@ const props = defineProps({
     ...
     <Banner
         :CarlImgPath="'/assets/images/LoginImg/logo-icon.svg'"
-        :secondaryImg="'/images/extra-mascot.png'"
+        :secondaryImg="'assets/images/extra-mascot.png'"
         bgColor="#f5bc8d"
         curveColor="#f8cba6"
         ...
@@ -126,14 +126,17 @@ const props = defineProps({
 ```
 
 ## 📦 Integration Example: Banner + Form Layout
-> This example shows how to use the `Banner` alongside a responsive `grid`-based form layout, such as an email subscription form.
+> This example shows how to use the `Banner` alongside a responsive `grid` based form layout, such as an email subscription form.
 
 **1.** Import `Banner` component and `checkDeviceType`:
 ```
 <script setup>
 /* * * * * * subscriptionForm.vue * * * * * */
+
+// NOTE: Assumes subscriptionForm.vue exists in src/pages/subscriptionForm/
 import Banner from "../../components/AccountPages/Banner.vue";
 import { useDeviceType } from "../../Utilities/checkDeviceType";
+
 const { isMobile, isTablet } = useDeviceType();
 </script>
 ```
@@ -153,7 +156,7 @@ const { isMobile, isTablet } = useDeviceType();
         <!-- NOTE: This form has only one input and a submit button, so isPageShort is set to true for simplicity -->
         <Banner
             id="email-banner"
-            :CarlImgPath="'/path/to/carl/image.png'"
+            :CarlImgPath="'/assets/images/LoginImg/logo-icon.svg'"
             bgColor="#f5bc8d"
             curveColor="#f8cba6"
             :isPageShort="true"
@@ -253,7 +256,8 @@ input {
 <script setup>
 /* * * * * * subscriptionForm.vue * * * * * */
 
-// Components
+// NOTE: Assumes subscriptionForm.vue exists in src/pages/subscriptionForm/
+
 import Banner from "../../components/AccountPages/Banner.vue";
 import Header from "../../components/Header/Header.vue";
 import Footer from "../../components/Footer/Footer.vue";
