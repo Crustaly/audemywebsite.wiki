@@ -19,13 +19,13 @@ src/components/AccountPages/Banner.vue
 > ❗️ __Note:__ The banner does not control the layout of form elements. Instead, it complements responsive form layouts such as `grid` or `flex` based structures.
 
 ## 🗂️ Table of Contents
-- [Props](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#props)
+- [Props](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#-props)
   - [Complete Props Example](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#complete-props-example)
 - [Responsive Behavior](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#---responsive-behavior)
-- [Customization Add Props or Images](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#customization-add-props-or-images)
-  - [Example Add secondaryimg Prop](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#example-add-secondaryimg-prop)
-- [Integration Example Banner Form Layout](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#integration-example-banner--form-layout)
-- [Summary](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#summary)
+- [Customization Add Props or Images](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#%EF%B8%8F-customization-add-props-or-images)
+  - [Example Add `secondaryimg` Prop](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#example-add-secondaryimg-prop)
+- [Integration Example Banner Form Layout](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#-integration-example-banner--form-layout)
+- [Summary](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#-summary)
   
 <hr>
 
