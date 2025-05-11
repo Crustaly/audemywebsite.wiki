@@ -132,9 +132,9 @@ const props = defineProps({
 **1.** Import `Banner` component and `checkDeviceType`:
 ```
 <script setup>
-/* * * * * * subscriptionForm.vue * * * * * */
+/* * * * * * SubscriptionForm.vue * * * * * */
 
-// NOTE: Assumes subscriptionForm.vue exists in src/pages/subscriptionForm/
+// NOTE: Assumes SubscriptionForm.vue exists in src/pages/SubscriptionForm/
 import Banner from "../../components/AccountPages/Banner.vue";
 import { useDeviceType } from "../../Utilities/checkDeviceType";
 
@@ -149,7 +149,7 @@ const { isMobile, isTablet } = useDeviceType();
 
 ```
 <template>
-    <!-- * * * * * subscriptionForm.vue * * * * * -->
+    <!-- * * * * * SubscriptionForm.vue * * * * * -->
     <div 
         id="subscription-container"
         :class="[
@@ -219,7 +219,7 @@ const { isMobile, isTablet } = useDeviceType();
 **3.** Add Responsive `Grid` CSS Media Queries (Mobile-first to Desktop):
 ```
 <style scoped>
-/* * * * * * subscriptionForm.vue * * * * * /
+/* * * * * * SubscriptionForm.vue * * * * * /
 
 /* * * * * Default: Mobile view (max-width: 639px) * * * * */
 label {
@@ -259,9 +259,9 @@ input {
 **4.** For UI consistency, import `Header` and `Footer` components:
 ```
 <script setup>
-/* * * * * * subscriptionForm.vue * * * * * */
+/* * * * * * SubscriptionForm.vue * * * * * */
 
-// NOTE: Assumes subscriptionForm.vue exists in src/pages/subscriptionForm/
+// NOTE: Assumes SubscriptionForm.vue exists in src/pages/SubscriptionForm/
 
 import Banner from "../../components/AccountPages/Banner.vue";
 import Header from "../../components/Header/Header.vue";
@@ -276,7 +276,7 @@ const { isMobile, isTablet } = useDeviceType();
 **5.** Update your page `<template>` to include `Header` and `Footer`:
 ```
 <template>
-    <!-- * * * * * subscriptionForm.vue * * * * * -->
+    <!-- * * * * * SubscriptionForm.vue * * * * * -->
     <div 
         :class="[
             'relative', 
