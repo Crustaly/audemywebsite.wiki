@@ -12,7 +12,8 @@ src/components/AccountPages/Banner.vue
 - Responsive Layout: Adjusts layout automatically based on screen size using a mobile-first approach.
   - Top, Row-based banner on smaller viewports (mobile, tablet)
   - Side, columnar banner on large screens (desktops)
-- Customizable via `props` (background color, SVG curve color, decorative images, layout spacing)
+- Customizable via `props` 
+  - (background color, SVG curve color, decorative images, layout spacing)
 - Reusable Across Pages: Works well with form layouts, especially `grid` based designs for finer control.
 
 > ❗️ __Note:__ The banner does not control the layout of form elements. Instead, it complements responsive form layouts such as `grid` or `flex` based structures.
