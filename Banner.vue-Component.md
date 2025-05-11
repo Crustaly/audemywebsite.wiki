@@ -143,9 +143,9 @@ const { isMobile, isTablet } = useDeviceType();
 ```
 
 **2.** Add responsive wrapper & form: 
-> Use #subscription-container as the wrapper
-> Use #email-banner as the banner
-> Use #email-form-container as the form
+> Use `#subscription-container` as the wrapper <br>
+> Use `#email-banner` as the banner <br>
+> Use `#email-form-container` as the form
 
 ```
 <template>
