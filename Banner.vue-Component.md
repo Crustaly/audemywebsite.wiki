@@ -25,6 +25,7 @@ src/components/AccountPages/Banner.vue
 - [Customization Add Props or Images](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#%EF%B8%8F-customization-add-props-or-images)
   - [Example Add `secondaryimg` Prop](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#example-add-secondaryimg-prop)
 - [Integration Example Banner & Form Layout](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#-integration-example-banner--form-layout)
+  - [Demo](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#-demo)
 - [Summary](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#-summary)
   
 <hr>
@@ -282,6 +283,15 @@ const { isMobile, isTablet } = useDeviceType();
     <Footer />
 </template>
 ```
+
+### 🎨 Demo
+> Visual demo for the final email subscription form example:
+
+| Viewport          | Screenshot                                     |
+|-------------------|------------------------------------------------|
+| **Mobile / Small**   | <img src="link-to-mobile-demo.png" width="300">     |
+| **Tablet / Medium**  | <img src="link-to-tablet-demo.png" width="300">     |
+| **Desktop / Large**  | <img src="link-to-desktop-demo.png" width="300">    |
 
 ## 📋 Summary
 - `Banner.vue` provides a flexible, mobile-first decorative layout element for forms.
