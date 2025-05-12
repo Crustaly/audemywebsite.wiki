@@ -81,7 +81,7 @@ import { defineProps } from "vue";
 const props = defineProps({
     CarlImgPath: {
         type: String,
-        required: false,
+        required: false
     }, 
     secondaryImg: {
         type: String,
@@ -143,9 +143,9 @@ const { isMobile, isTablet } = useDeviceType();
 ```
 
 **2.** Add responsive wrapper & form: 
-> Use `#subscription-container` as the wrapper <br>
-> Use `#email-banner` as the banner <br>
-> Use `#email-form-container` as the form
+> - Use `#subscription-container` as the wrapper <br>
+> - Use `#email-banner` as the banner <br>
+> - Use `#email-form-container` as the form
 
 ```
 <template>
