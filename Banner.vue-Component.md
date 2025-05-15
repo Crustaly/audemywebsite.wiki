@@ -62,8 +62,6 @@ src/components/AccountPages/Banner.vue
 // Mobile: `isMobile`
 ```
 
-> ❗️ __Note:__ For best results, use an image **under** `200px` in height and `640px` in width. This aligns with the mobile-first banner’s dimensions. The image will resize responsively depending on whether its width exceeds its height, while maintaining its aspect ratio. 
-
 ## ⚙️ Customization: Add Props or Images
 - You can extend the Banner component by:
   - Adding new props (e.g., a second image)
