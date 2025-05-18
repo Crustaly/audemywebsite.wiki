@@ -20,6 +20,7 @@ src/components/AccountPages/Banner.vue
 
 ## 🗂️ Table of Contents
 - [Props](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#-props)
+  - ["Tall" vs "Wide" Images](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#tall-vs-wide-images)
   - [Complete Props Example](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#complete-props-example)
 - [Responsive Behavior](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#---responsive-behavior)
 - [Customization Add Props or Images](https://github.com/Crustaly/audemywebsite/wiki/Banner.vue-Component#%EF%B8%8F-customization-add-props-or-images)
@@ -34,9 +35,19 @@ src/components/AccountPages/Banner.vue
 | Prop          | Type    | Default / Required | Purpose                                                                                                      | Example Usage                                                       |
 | ------------- | ------- | ------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
 | `CarlImgPath` | `String`  | Optional           | Path to image (e.g., Carl mascot)                                                  | ```<Banner :CarlImgPath="'/assets/images/LoginImg/logo-icon.svg'" />``` |
+| `isWideImg`   | `Boolean`| `true` (Optional)   | Indicates if Carl image is wide (width > height). If `false`, `Banner` adjusts to better fit "tall" Carl images. | `<Banner :isWideImg="false" />`                                     |
 | `bgColor`     | `String`  | Optional           | Background color of the banner (hex, rgba, or named color)                                   | ```<Banner bgColor="#f5bc8d" />```                                      |
 | `curveColor`  | `String`  | Optional           | Color of the SVG curves used for decoration<br><br>(A matching SVG curve, using the same color, is added at the bottom for columnar form layouts) | ```<Banner curveColor="rgba(100, 40, 55, 0.8)" />```                                   |
 | `isPageShort` | `Boolean` | `false`<br>(Optional) | If `true`, adjusts layout for short pages/content (e.g., School Form)<br><br>(Reduces spacing and sizes) | ```<Banner :isPageShort="showSchoolForm" />```                          |
+
+### "Tall" vs "Wide" Images
+
+> A *wide* image has a landscape orientation, while a *tall* image has a portrait orientation. `isWideImg` ensures the Carl image is contained within `Banner`. 
+
+| Type   | Example | 
+|--------|:------------------:|
+| **"Tall" Image** <br> <br> <i>`200x256`</i> <br> (height > width) | <img src="https://github.com/Crustaly/audemywebsite/blob/main/public/assets/images/events/events-image.svg" width="200"> | 
+| **"Wide" Image** <br> <br> <i>`200x129`</i> <br> (width > height) | <img src="https://github.com/Crustaly/audemywebsite/blob/preprod/public/assets/images/SignUpImg/signup-carl.png" width="200"> |
 
 ### Complete Props Example
 ```
