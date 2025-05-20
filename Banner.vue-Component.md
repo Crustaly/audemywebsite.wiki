@@ -35,7 +35,7 @@ src/components/AccountPages/Banner.vue
 | Prop          | Type    | Default / Required | Purpose                                                                                                      | Example Usage                                                       |
 | ------------- | ------- | ------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
 | `CarlImgPath` | `String`  | Optional           | Path to image (e.g., Carl mascot)                                                  | ```<Banner :CarlImgPath="'/assets/images/LoginImg/logo-icon.svg'" />``` |
-| `isWideImg`   | `Boolean`| `true` (Optional)   | Indicates if Carl image is wide (width > height). <br><br>If `false`, `Banner` adjusts to better fit "tall" Carl images. | `<Banner :isWideImg="false" />`                                     |
+| `isImageWide`   | `Boolean`| `true` (Optional)   | Indicates if Carl image is wide (width > height). <br><br>If `false`, `Banner` adjusts to better fit "tall" Carl images. | `<Banner :isWideImg="false" />`                                     |
 | `bgColor`     | `String`  | Optional           | Background color of the banner (hex, rgba, or named color)                                   | ```<Banner bgColor="#f5bc8d" />```                                      |
 | `curveColor`  | `String`  | Optional           | Color of the SVG curves used for decoration<br><br>(A matching SVG curve, using the same color, is added at the bottom for columnar form layouts) | ```<Banner curveColor="rgba(100, 40, 55, 0.8)" />```                                   |
 | `isPageShort` | `Boolean` | `false`<br>(Optional) | If `true`, adjusts layout for short pages/content (e.g., School Form)<br><br>(Reduces spacing and sizes) | ```<Banner :isPageShort="showSchoolForm" />```                          |
@@ -43,7 +43,7 @@ src/components/AccountPages/Banner.vue
 ### "Tall" vs "Wide" Images
 
 > - A *wide* image has a landscape orientation, while a *tall* image has a portrait orientation. 
-> - `isWideImg` ensures the Carl image is contained within `Banner`. 
+> - `isImageWide` ensures the Carl image is contained within `Banner`. 
 
 | Type   | Example | 
 |--------|:------------------:|
