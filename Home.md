@@ -5,6 +5,7 @@ _(This wiki is under development. For wiki questions, feel to ping Carter Sargen
 ### Resources for a new developer (TBD)
 * Setup on your system - [Docs](https://github.com/Crustaly/audemywebsite/wiki/Setup-on-your-system)
 * Contribution Rules - [Rules](https://github.com/Crustaly/audemywebsite/wiki/Contributing-Rules)
+  * Pull Request (PR) Template - [Template](https://github.com/Crustaly/audemywebsite/wiki/Pull-Request-(PR)-Template)
 * Bug Reporting guidelines - [Guidelines](https://github.com/Crustaly/audemywebsite/wiki/Bug-Reporting-Guidelines)
 
 ### Resources for a new designer (TBD)
