@@ -1,5 +1,7 @@
+> Click to view Sample PR 
+
 <details>
-<summary> Sample PR: Markdown Preview (click to view) </summary>
+<summary> Markdown Preview </summary>
 
 ## Reference (if applicable)
 - This PR addresses [brief description of what the PR fixes or adds]  
@@ -75,8 +77,10 @@
 
 <hr> 
 
+> Click to view, copy, and paste/edit code for above PR template
+
 <details>
-<summary> Sample PR: Markdown Code (click to view, copy, and edit) </summary>
+<summary> Markdown Code </summary>
 
 ```
 ## Reference (if applicable)
