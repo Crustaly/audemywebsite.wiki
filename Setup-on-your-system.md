@@ -1,3 +1,4 @@
 - Google Cloud [Docs](https://github.com/Crustaly/audemywebsite/wiki/Google-Cloud-Setup)
 - OAuth [Docs](https://github.com/Crustaly/audemywebsite/wiki/OAuth-Setup-for-local-development)
 - Base URL setup [Docs](https://github.com/Crustaly/audemywebsite/wiki/Base-URL-setup)
+- Prettier setup [Docs](https://github.com/Crustaly/audemywebsite/wiki/Prettier-configuration)
